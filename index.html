@@ -3,65 +3,76 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Edward Mayen — Computer Engineer</title>
+  <meta name="theme-color" content="#080f1b" />
+  <meta name="description" content="Edward Mayen — Computer Engineering at McMaster. Embedded systems, RTL design and hardware verification." />
+  <title>Edward Mayen</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Sekuya&display=swap" rel="stylesheet">
-
 </head>
 <body>
-<div class="page-wrapper">
-<div class="parallax-bg"></div>
-<div class="stripe-bg"></div>
-<div class="parallax-waveform"></div>
+  <div class="parallax-bg" aria-hidden="true"></div>
+  <div class="parallax-waveform" aria-hidden="true"></div>
 
   <!-- ── NAV ── -->
-  <nav>
+  <nav aria-label="Primary navigation">
     <div class="container nav-inner">
+      <a class="nav-logo" href="#hero" aria-label="Edward Mayen, back to top">
+        <span class="nav-logo-mark" aria-hidden="true"></span>
+        Edward Mayen
+      </a>
+
       <ul class="nav-links" id="navLinks">
         <li><a href="#about"      class="nav-link">about</a></li>
+        <li><a href="#skills"     class="nav-link">skills</a></li>
         <li><a href="#experience" class="nav-link">experience</a></li>
         <li><a href="#projects"   class="nav-link">projects</a></li>
         <li><a href="#awards"     class="nav-link">awards</a></li>
         <li><a href="#contact"    class="nav-link nav-cta">contact</a></li>
       </ul>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
-  <!-- ══════════════════════════════════════ HERO ══════════════════════════════════════ -->
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
   <section id="hero">
-    <div class="shard shard-right shard-hero-r"></div>
-    <div class="shard shard-left shard-hero-l"></div>
-    <div class="container" style="max-width:1360px;">
+    <div class="shard shard-right shard-hero-r" aria-hidden="true"></div>
+    <div class="shard shard-hero-l" aria-hidden="true"></div>
+
+    <div class="container">
       <div class="hero-grid">
         <div class="hero-content">
-          <h1 class="hero-name">Edward<em>Mayen</em></h1>
-          <p class="hero-title">$ Computer Engineering @ McMaster<br>Incoming Silicon Design Engineer @ AMD</p>
+          <div class="hero-kicker">Computer Engineering · McMaster University</div>
+
+          <h1 class="hero-name"><span>Edward</span><em>Mayen</em></h1>
+
+          <p class="hero-title">Computer Engineering @ McMaster<br>Incoming Silicon Design Engineer @ AMD</p>
+
           <p class="hero-desc">
-            Experienced in Embedded Systems, RTL Design & Hardware Verification.<br>
+            Experienced in embedded systems, RTL design and hardware verification.
             B.Eng Computer Engineering candidate at McMaster University, based in Mississauga, Ontario.
           </p>
 
           <div class="hero-actions">
-            <a href="#projects" class="btn-primary">
+            <a href="#projects" class="btn btn-primary">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 6h16M4 12h16M4 18h8"/></svg>
               View Projects
             </a>
-            <a href="#contact" class="btn-ghost">
+            <a href="#contact" class="btn btn-ghost">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
               Get in Touch
             </a>
           </div>
         </div>
-        <div class="hero-media reveal reveal-delay-1">
+
+        <div class="hero-media">
           <div class="hero-img-wrap">
-            <img class="hero-img" src="assets/hero.jpg" alt="Edward Mayen" />
+            <img class="hero-img" src="assets/hero.jpg" alt="Edward Mayen" fetchpriority="high" />
             <div class="hero-img-placeholder">Add hero.jpg</div>
           </div>
         </div>
@@ -71,34 +82,35 @@
 
   <div class="section-divider"></div>
 
-  <!-- ══════════════════════════════════════ ABOUT ══════════════════════════════════════ -->
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
   <section id="about">
-    <div class="shard shard-left" style="top:12%; left:-150px; width:280px; height:280px; opacity:0.5; transform:rotate(3deg);"></div>
     <div class="container">
-      <div class="reveal">
-        <div class="section-label">About Me</div>
-        <h2 class="section-title">All about me :)</h2>
+      <div class="section-head reveal">
+        <div>
+          <div class="section-label">About me</div>
+          <h2 class="section-title">All About me :)</h2>
+        </div>
       </div>
 
-      <div class="about-grid" style="margin-top:52px">
-
-        <div class="about-media reveal reveal-delay-2">
+      <div class="about-grid">
+        <div class="about-media reveal reveal-delay-1">
           <div class="about-img-wrap">
-            <img class="about-img" src="assets/about.jpg" alt="Edward Mayen" />
+            <img class="about-img" src="assets/about.jpg" alt="Edward Mayen" loading="lazy" decoding="async" />
             <div class="about-img-placeholder">Add about.jpg</div>
           </div>
         </div>
 
-        <div class="about-text reveal reveal-delay-1">
+        <div class="about-text reveal reveal-delay-2">
           <p>
             I'm <strong>Edward Mayen</strong>, a Computer Engineering student at
             <strong>McMaster University</strong> (Class of 2029, 4.0 GPA), based in Mississauga, Ontario.
-		  </p><p>
-			Outside of engineering, I'm happiest staying active and exploring. I love hiking, playing volleyball and basketball, and getting outside whenever I can.</p>
-			
-			<p>
-				I've also always had a habit of taking things apart just to understand how they work—then usually putting them back together into something of my own. Whether it's a new project, a broken gadget, or an idea I can't stop thinking about, I enjoy figuring things out and making things.
-		  </p>
+          </p>
+          <p>
+            Outside of engineering, I'm happiest staying active and exploring. I love hiking, playing volleyball and basketball, and getting outside whenever I can.
+          </p>
+          <p>
+            I've also always had a habit of taking things apart just to understand how they work — then usually putting them back together into something of my own. Whether it's a new project, a broken gadget, or an idea I can't stop thinking about, I enjoy figuring things out and making things.
+          </p>
         </div>
       </div>
     </div>
@@ -106,33 +118,31 @@
 
   <div class="section-divider"></div>
 
-  <!-- ══════════════════════════════════════ SKILLS ══════════════════════════════════════ -->
+  <!-- ═══════════════════════════ SKILLS ═══════════════════════════ -->
   <section id="skills">
     <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-label">Skills</div>
+          <h2 class="section-title">What I've worked with.</h2>
+        </div>
+      </div>
+
       <div class="reveal">
-        <div class="section-label">Skills</div>
-        <h2 class="section-title">Skills I've gained.</h2>
-          <p>
-			My work sits at hardware-firmware gap, being experienceed in RTL design, embedded firmware,
-            PCB layout, and control systems.
-          </p><br>
-          <p>
-            On the hardware side I design PCBs in Altium and KiCad, write SystemVerilog RTL and
-            testbenches verified in Vivado, and debug with an oscilloscope and multimeter when things
-            don't behave the way the schematic says they should. On the firmware side I work across
-            C/C++, Python, Java, and TypeScript, from bare-metal firmware to data pipelines.
-          </p><br>
-          <p>
-            I'm currently a member of <strong>McMaster Baja Racing's</strong> Data Acquisition team,
-            and previously served as president and software lead of a competitive robotics team that
-            qualified for Ontario Provincials twice.
-          </p>
+        <p class="intro">
+          My work sits at the hardware–firmware boundary, with experience in RTL design, embedded firmware, PCB layout and control systems.
+        </p>
+        <p class="intro">
+          On the hardware side I design PCBs in Altium and KiCad, write SystemVerilog RTL and testbenches verified in Vivado, and debug with an oscilloscope and multimeter when things don't behave the way the schematic says they should. On the firmware side I work across C/C++, Python, Java and TypeScript, from bare-metal firmware to data pipelines.
+        </p>
+        <p class="intro">
+          I'm currently a member of <strong>McMaster Baja Racing's</strong> Data Acquisition team, and previously served as president and software lead of a competitive robotics team that qualified for Ontario Provincials twice.
         </p>
       </div>
 
-      <div class="skills-wrap reveal reveal-delay-2" style="margin-top:44px">
-        <div>
-          <div class="skill-group-title">// HDL &amp; Digital Design</div>
+      <div class="skills-wrap reveal reveal-delay-1">
+        <div class="skill-group">
+          <div class="skill-group-title">HDL &amp; Digital Design</div>
           <div class="skill-tags">
             <span class="skill-tag">Verilog</span>
             <span class="skill-tag">SystemVerilog</span>
@@ -141,8 +151,9 @@
             <span class="skill-tag">Testbench Development</span>
           </div>
         </div>
-        <div>
-          <div class="skill-group-title">// Embedded Systems</div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Embedded Systems</div>
           <div class="skill-tags">
             <span class="skill-tag">Arduino</span>
             <span class="skill-tag">ESP32</span>
@@ -151,8 +162,9 @@
             <span class="skill-tag">I²C / SPI / CAN Bus</span>
           </div>
         </div>
-        <div>
-          <div class="skill-group-title">// Electronics</div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Electronics</div>
           <div class="skill-tags">
             <span class="skill-tag">Signal Analysis</span>
             <span class="skill-tag">Oscilloscope</span>
@@ -163,8 +175,9 @@
             <span class="skill-tag">Simulink</span>
           </div>
         </div>
-        <div>
-          <div class="skill-group-title">// Software</div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Software</div>
           <div class="skill-tags">
             <span class="skill-tag">C / C++</span>
             <span class="skill-tag">Python</span>
@@ -182,220 +195,215 @@
     </div>
   </section>
 
-
-
   <div class="section-divider"></div>
 
-  <!-- ══════════════════════════════════════ EXPERIENCE ══════════════════════════════════════ -->
+  <!-- ═════════════════════════ EXPERIENCE ═════════════════════════ -->
   <section id="experience">
     <div class="container">
-      <div class="reveal">
-        <div class="section-label">Experience</div>
-        <h2 class="section-title">Where I've worked.</h2>
+      <div class="section-head reveal">
+        <div>
+          <div class="section-label">Experience</div>
+          <h2 class="section-title">Experience i've gained.</h2>
+        </div>
       </div>
-      <div class="exp-list" style="margin-top:52px">
 
-
-        <div class="exp-card reveal ">
-          <div class="exp-header">
-            <div class="exp-left">
-              <div class="exp-role">Silicon Design Engineer</div>
-              <div class="exp-org">AMD <span class="exp-loc">· Markham, ON</span></div>
+      <div class="exp-list">
+        <div class="exp-card reveal">
+          <div class="exp-index">01</div>
+          <div>
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Silicon Design Engineer</div>
+                <div class="exp-org">AMD <span class="exp-loc">· Markham, ON</span></div>
+              </div>
+              <div class="exp-date">May 2027 — Aug 2028</div>
             </div>
-            <div class="exp-date">May 2027 — Aug 2028</div>
-          </div>
-          <ul class="exp-bullets">
-            <li>I just got excited, so i threw this on here early
-            <li>Incoming internship, MI series GPU design & performance verification.
-          </ul>
-          <div class="exp-tags">
-            <span class="card-tag">SystemVerilog</span><span class="card-tag">UVM</span><span class="card-tag">C++</span>
+            <ul class="exp-bullets">
+              <li>Incoming internship — MI series GPU design and performance verification.</li>
+            </ul>
+            <div class="exp-tags">
+              <span class="card-tag">SystemVerilog</span><span class="card-tag">UVM</span><span class="card-tag">C++</span>
+            </div>
           </div>
         </div>
 
-
-        <div class="exp-card reveal ">
-          <div class="exp-header">
-            <div class="exp-left">
-              <div class="exp-role">Hardware Validation & Test Engineering Co-op</div>
-              <div class="exp-org">HealthHub Solutions <span class="exp-loc">· Milton, ON</span></div>
+        <div class="exp-card reveal">
+          <div class="exp-index">02</div>
+          <div>
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Hardware Validation &amp; Test Engineering Co-op</div>
+                <div class="exp-org">HealthHub Solutions <span class="exp-loc">· Milton, ON</span></div>
+              </div>
+              <div class="exp-date">Jun 2026 — Aug 2026</div>
             </div>
-            <div class="exp-date">Jun 2026 — Aug 2026</div>
-          </div>
-          <ul class="exp-bullets">
-            <li>Engineered a custom Python testing framework for RF coax channel bank validation and performed RJ12 control-line testing to verify signal integrity, streamlining QA across <strong>400+ deployment units</strong>.</li>
-            <li>Isolated hardware failures on defective PCB assemblies using oscilloscopes and diagnostic test jigs, performing micro-soldering component repairs to restore system validation compliance.</li>
-            <li>Validated core board functionality including I/O, USB, audio, and display subsystems, and flashed / configured Arch Linux based firmware using systemd and GRUB to ensure compliance with current builds.</li>
-            <li>Flashed &amp; debugged x86 BIOS firmware present on the systems, inspecting BIOS dumps via hex editors and serial console output to isolate corrupted firmware regions and restore boot compliance across affected units.</li>
-          </ul>
-          <div class="exp-tags">
-            <span class="card-tag">PCB Repair</span><span class="card-tag">Soldering</span><span class="card-tag">Linux Firmware</span><span class="card-tag">Oscilloscope</span><span class="card-tag">Python</span><span class="card-tag">QA</span>
+            <ul class="exp-bullets">
+              <li>Engineered a custom Python testing framework for RF coax channel bank validation and performed RJ12 control-line testing to verify signal integrity, streamlining QA across <strong>400+ deployment units</strong>.</li>
+              <li>Isolated hardware failures on defective PCB assemblies using oscilloscopes and diagnostic test jigs, performing micro-soldering component repairs to restore system validation compliance.</li>
+              <li>Validated core board functionality including I/O, USB, audio and display subsystems, and flashed / configured Arch Linux based firmware using systemd and GRUB to ensure compliance with current builds.</li>
+              <li>Flashed &amp; debugged x86 BIOS firmware present on the systems, inspecting BIOS dumps via hex editors and serial console output to isolate corrupted firmware regions and restore boot compliance across affected units.</li>
+            </ul>
+            <div class="exp-tags">
+              <span class="card-tag">PCB Repair</span><span class="card-tag">Soldering</span><span class="card-tag">Linux Firmware</span><span class="card-tag">Oscilloscope</span><span class="card-tag">Python</span><span class="card-tag">QA</span>
+            </div>
           </div>
         </div>
 
-        <div class="exp-card reveal reveal-delay-1">
-          <div class="exp-header">
-            <div class="exp-left">
-              <div class="exp-role">Data Acquisition Member</div>
-              <div class="exp-org">McMaster Baja Racing <span class="exp-loc">· Hamilton, ON</span></div>
+        <div class="exp-card reveal">
+          <div class="exp-index">03</div>
+          <div>
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Data Acquisition Member</div>
+                <div class="exp-org">McMaster Baja Racing <span class="exp-loc">· Hamilton, ON</span></div>
+              </div>
+              <div class="exp-date">Oct 2025 — Present</div>
             </div>
-            <div class="exp-date">Oct 2025 — Present</div>
-          </div>
-          <ul class="exp-bullets">
-            <li>Designed a Hardware-in-the-Loop (HIL) simulator to inject signal faults and simulate high-frequency RPM data, validating off-vehicle firmware fault-recovery routines and expected operation.</li>
-            <li>Redesigned the vehicle's PCB layout utilizing Altium Designer, achieving a <strong>19% reduction</strong> in spatial footprint.</li>
-            <li>Debugged and improved interrupt-driven C++ firmware for sensor data acquisition, increasing system reliability through outlier filtering.</li>
-            <li>Developed a Java based telemetry tool with a TypeScript frontend for sensor data modelling and visualization, managed via Git.</li>
-          </ul>
-          <div class="exp-tags">
-            <span class="card-tag">C++</span><span class="card-tag">Arduino</span><span class="card-tag">Teensy</span><span class="card-tag">Altium</span><span class="card-tag">PCB Design</span><span class="card-tag">TypeScript</span><span class="card-tag">Java</span>
+            <ul class="exp-bullets">
+              <li>Designed a Hardware-in-the-Loop (HIL) simulator to inject signal faults and simulate high-frequency RPM data, validating off-vehicle firmware fault-recovery routines and expected operation.</li>
+              <li>Redesigned the vehicle's PCB layout utilizing Altium Designer, achieving a <strong>19% reduction</strong> in spatial footprint.</li>
+              <li>Debugged and improved interrupt-driven C++ firmware for sensor data acquisition, increasing system reliability through outlier filtering.</li>
+              <li>Developed a Java based telemetry tool with a TypeScript frontend for sensor data modelling and visualization, managed via Git.</li>
+            </ul>
+            <div class="exp-tags">
+              <span class="card-tag">C++</span><span class="card-tag">Arduino</span><span class="card-tag">Teensy</span><span class="card-tag">Altium</span><span class="card-tag">PCB Design</span><span class="card-tag">TypeScript</span><span class="card-tag">Java</span>
+            </div>
           </div>
         </div>
 
-
-        <div class="exp-card reveal reveal-delay-2">
-          <div class="exp-header">
-            <div class="exp-left">
-              <div class="exp-role">President &amp; Software Lead</div>
-              <div class="exp-org">Vex Warrior Robotix <span class="exp-loc">· Mississauga, ON</span></div>
+        <div class="exp-card reveal">
+          <div class="exp-index">04</div>
+          <div>
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">President &amp; Software Lead</div>
+                <div class="exp-org">Vex Warrior Robotix <span class="exp-loc">· Mississauga, ON</span></div>
+              </div>
+              <div class="exp-date">Sep 2023 — Feb 2025</div>
             </div>
-            <div class="exp-date">Sep 2023 — Feb 2025</div>
-          </div>
-          <ul class="exp-bullets">
-            <li>Designed and tuned an 8-motor C++ control system, implementing custom PID loops and input handling to ensure 2cm positional accuracy and 1° heading precision.</li>
-            <li>Developed autonomous routines utilizing sensor-driven coordinate tracking, securing a <strong>Top 20</strong> placement at provincial-level competitions.</li>
-            <li>Mentored 15 junior developers, qualifying Jr. teams for <strong>two consecutive</strong> Ontario Provincial Championships.</li>
-          </ul>
-          <div class="exp-tags">
-            <span class="card-tag">C++</span><span class="card-tag">PID Control</span><span class="card-tag">Robotics</span><span class="card-tag">Team Lead</span>
+            <ul class="exp-bullets">
+              <li>Designed and tuned an 8-motor C++ control system, implementing custom PID loops and input handling to ensure 2cm positional accuracy and 1° heading precision.</li>
+              <li>Developed autonomous routines utilizing sensor-driven coordinate tracking, securing a <strong>Top 20</strong> placement at provincial-level competitions.</li>
+              <li>Mentored 15 junior developers, qualifying Jr. teams for <strong>two consecutive</strong> Ontario Provincial Championships.</li>
+            </ul>
+            <div class="exp-tags">
+              <span class="card-tag">C++</span><span class="card-tag">PID Control</span><span class="card-tag">Robotics</span><span class="card-tag">Team Lead</span>
+            </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
   <div class="section-divider"></div>
 
-  <!-- ══════════════════════════════════════ PROJECTS ══════════════════════════════════════ -->
+  <!-- ══════════════════════════ PROJECTS ══════════════════════════ -->
   <section id="projects">
-    <div class="shard shard-right" style="top:-4%; right:-160px; width:300px; height:300px; opacity:0.4; transform:rotate(-5deg);"></div>
     <div class="container">
-      <div class="projects-header reveal">
-        <div class="section-label">Projects</div>
-        <h2 class="section-title">My favorite projects.</h2>
+      <div class="section-head reveal">
+        <div>
+          <div class="section-label">Projects</div>
+          <h2 class="section-title">My projects.</h2>
+        </div>
       </div>
 
-      <div class="projects-grid" id="projectsGrid">
-
-        <!-- ── Single-Cycle RISC-V CPU ── -->
-        <div class="project-card reveal">
+      <div class="projects-grid">
+        <!-- Single-Cycle RISC-V CPU -->
+        <article class="project-card reveal">
           <div class="card-img-wrap corner-frame">
-			<a href="https://github.com/CowMan999/riscv-and-verification">
-            <img class="card-img" src="assets/board.png" alt="Single-Cycle RISC-V CPU" /></a>
-            <div class="card-img-placeholder">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span>// add project image</span>
-            </div>
+            <a href="https://github.com/CowMan999/riscv-and-verification" target="_blank" rel="noopener" aria-label="View RISC-V CPU repository">
+              <img class="card-img" src="assets/board.png" alt="Single-Cycle RISC-V CPU" loading="lazy" decoding="async" />
+            </a>
+            <div class="card-img-placeholder"><span>Add project image</span></div>
             <div class="card-badge">RV32I</div>
-            <a class="card-link-float" href="https://github.com/CowMan999/riscv-and-verification" target="_blank" rel="noopener" title="GitHub">
+            <a class="card-link-float" href="https://github.com/CowMan999/riscv-and-verification" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
             </a>
           </div>
           <div class="card-body">
             <div class="card-date">SystemVerilog · Vivado · Testbench — Aug 2026</div>
-            <div class="card-title">Single-Cycle RISC-V CPU</div>
-            <div class="card-desc">Designed a single-cycle RISC-V (RV32I) CPU core in SystemVerilog, architecting the ALU, control unit, register file, and memory interfaces to RV32I ISA specifications. Built a self-checking testbench combining SystemVerilog Assertions (SVA) with a Python golden reference model and constrained-random instruction generation, catching functional bugs including an inferred-latch bug that aliased SRLI/SRAI and an unmasked JALR target address. Synthesized and implemented the RTL onto a Xilinx Zynq-7020 SoC using Vivado, closing timing at 50MHz with +4.08 ns worst negative slack.</div>
+            <h3 class="card-title">Single-Cycle RISC-V CPU</h3>
+            <p class="card-desc">Designed a single-cycle RISC-V (RV32I) CPU core in SystemVerilog, architecting the ALU, control unit, register file and memory interfaces to RV32I ISA specifications. Built a self-checking testbench combining SystemVerilog Assertions (SVA) with a Python golden reference model and constrained-random instruction generation, catching functional bugs including an inferred-latch bug that aliased SRLI/SRAI and an unmasked JALR target address. Synthesized and implemented the RTL onto a Xilinx Zynq-7020 SoC using Vivado, closing timing at 50MHz with +4.08 ns worst negative slack.</p>
             <div class="card-tags">
               <span class="card-tag">SystemVerilog</span><span class="card-tag">RISC-V</span><span class="card-tag">RTL Design</span><span class="card-tag">Vivado</span><span class="card-tag">Testbenches</span>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- ── UART TX/RX Core ── -->
-        <div class="project-card reveal reveal-delay-1">
+        <!-- UART TX/RX Core -->
+        <article class="project-card reveal reveal-delay-1">
           <div class="card-img-wrap corner-frame">
-            <a href="https://github.com/CowMan999/uart-controler-tb" target="_blank" rel="noopener">
-              <img class="card-img" src="assets/uart.png" alt="UART TX/RX Core" />
+            <a href="https://github.com/CowMan999/uart-controler-tb" target="_blank" rel="noopener" aria-label="View UART controller repository">
+              <img class="card-img" src="assets/uart.png" alt="UART TX/RX Core" loading="lazy" decoding="async" />
             </a>
-            <div class="card-img-placeholder">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span>// add project image</span>
-            </div>
+            <div class="card-img-placeholder"><span>Add project image</span></div>
             <div class="card-badge">UART</div>
-            <a class="card-link-float" href="https://github.com/CowMan999/uart-controler-tb" target="_blank" rel="noopener" title="GitHub">
+            <a class="card-link-float" href="https://github.com/CowMan999/uart-controler-tb" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
             </a>
           </div>
           <div class="card-body">
             <div class="card-date">SystemVerilog · Vivado · Testbench — In Progress</div>
-            <div class="card-title">UART Controler & Testbench</div>
-            <div class="card-desc">Synthesizable UART transmitter and receiver in SystemVerilog with independent baud and 16x oversampling clock generation. Self-checking loopback testbench with randomized byte generation catches framing and timing errors. Found and fixed several multiple-driver and race-condition bugs across always_ff blocks during RTL review.</div>
+            <h3 class="card-title">UART Controller &amp; Testbench</h3>
+            <p class="card-desc">Synthesizable UART transmitter and receiver in SystemVerilog with independent baud and 16x oversampling clock generation. Self-checking loopback testbench with randomized byte generation catches framing and timing errors. Found and fixed several multiple-driver and race-condition bugs across always_ff blocks during RTL review.</p>
             <div class="card-tags">
               <span class="card-tag">SystemVerilog</span><span class="card-tag">UART</span><span class="card-tag">RTL Design</span><span class="card-tag">Vivado</span><span class="card-tag">Testbenches</span>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- ── ESP32 Offline Map Display ── -->
-        <div class="project-card reveal reveal-delay-2">
+        <!-- ESP32 Offline Map Display -->
+        <article class="project-card reveal reveal-delay-2">
           <div class="card-img-wrap corner-frame">
-            <a href="https://github.com/CowMan999/esp-offline-map" target="_blank" rel="noopener">
-              <img class="card-img" src="assets/pcb.png" alt="ESP32 Offline Map Display" />
+            <a href="https://github.com/CowMan999/esp-offline-map" target="_blank" rel="noopener" aria-label="View ESP32 map display repository">
+              <img class="card-img" src="assets/pcb.png" alt="ESP32 Offline Map Display" loading="lazy" decoding="async" />
             </a>
-            <div class="card-img-placeholder">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span>// add project image</span>
-            </div>
+            <div class="card-img-placeholder"><span>Add project image</span></div>
             <div class="card-badge">ESP32</div>
-            <a class="card-link-float" href="https://github.com/CowMan999/esp-offline-map" target="_blank" rel="noopener" title="GitHub">
+            <a class="card-link-float" href="https://github.com/CowMan999/esp-offline-map" target="_blank" rel="noopener" title="View on GitHub" aria-label="View on GitHub">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
             </a>
           </div>
           <div class="card-body">
             <div class="card-date">PCB Design · Sensor Analytics — Feb 2026</div>
-            <div class="card-title">ESP32 Offline Map Display</div>
-            <div class="card-desc">Designed a KiCad PCB integrating an ESP32, Neo M8 GPS (UART), and TFT LCD (SPI) with optimized trace routing for noise immunity. Engineered C++ firmware with custom memory allocation to render vector maps from SD storage, maintaining a 5Hz update rate in SRAM.</div>
+            <h3 class="card-title">ESP32 Offline Map Display</h3>
+            <p class="card-desc">Designed a KiCad PCB integrating an ESP32, Neo M8 GPS (UART) and TFT LCD (SPI) with optimized trace routing for noise immunity. Engineered C++ firmware with custom memory allocation to render vector maps from SD storage, maintaining a 5Hz update rate in SRAM.</p>
             <div class="card-tags">
               <span class="card-tag">ESP32</span><span class="card-tag">KiCad</span><span class="card-tag">SPI / I²C</span><span class="card-tag">GPS</span><span class="card-tag">TFT LCD</span>
             </div>
           </div>
-        </div>
-
+        </article>
       </div>
     </div>
   </section>
 
   <div class="section-divider"></div>
 
-  <!-- ══════════════════════════════════════ AWARDS ══════════════════════════════════════ -->
+  <!-- ═══════════════════════════ AWARDS ═══════════════════════════ -->
   <section id="awards">
     <div class="container">
-      <div class="reveal" style="margin-bottom:36px">
-        <div class="section-label">Awards</div>
-        <h2 class="section-title">Recognition.</h2>
+      <div class="section-head reveal">
+        <div>
+          <div class="section-label">Awards</div>
+          <h2 class="section-title">Recognition.</h2>
+        </div>
       </div>
+
       <div class="awards-grid reveal reveal-delay-1">
         <div class="award-card">
-          <div>
-            <div class="award-title">McMaster Undergraduate Scholarship</div>
-            <div class="award-sub">McMaster University · Faculty of Engineering</div>
-            <div class="award-detail">Merit-based award given to the top-ranked student in the faculty.</div>
-          </div>
+          <h3 class="award-title">McMaster Undergraduate Scholarship</h3>
+          <div class="award-sub">McMaster University · Faculty of Engineering</div>
+          <p class="award-detail">Merit-based award given to the top-ranked student in the faculty.</p>
         </div>
         <div class="award-card">
-          <div>
-            <div class="award-title">Canadian Computing Competition</div>
-            <div class="award-sub">University of Waterloo · 2024 &amp; 2025</div>
-            <div class="award-detail">Top 5% nationally (Jr. division), Certificate of Distinction.</div>
-          </div>
+          <h3 class="award-title">Canadian Computing Competition</h3>
+          <div class="award-sub">University of Waterloo · 2024 &amp; 2025</div>
+          <p class="award-detail">Top 5% nationally (Jr. division), Certificate of Distinction.</p>
         </div>
         <div class="award-card">
-          <div>
-            <div class="award-title">Canadian Senior Mathematics Competition</div>
-            <div class="award-sub">University of Waterloo · 2024</div>
-            <div class="award-detail">Top 3 in school, Certificate of Distinction.</div>
-          </div>
+          <h3 class="award-title">Canadian Senior Mathematics Competition</h3>
+          <div class="award-sub">University of Waterloo · 2024</div>
+          <p class="award-detail">Top 3 in school, Certificate of Distinction.</p>
         </div>
       </div>
     </div>
@@ -403,32 +411,30 @@
 
   <div class="section-divider"></div>
 
-  <!-- ══════════════════════════════════════ CONTACT ══════════════════════════════════════ -->
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
   <section id="contact">
     <div class="container">
       <div class="contact-cta reveal">
-        <div class="shard shard-left contact-shard-l"></div>
-        <div class="shard shard-right contact-shard-r"></div>
+        <div class="shard contact-shard-l" aria-hidden="true"></div>
+        <div class="shard shard-right contact-shard-r" aria-hidden="true"></div>
 
         <div class="contact-cta-inner">
-          <div class="section-label contact-cta-label">Contact</div>
+          <div class="section-label">Contact</div>
           <h2 class="contact-cta-title">Let's work together.</h2>
-          <p class="contact-cta-lead">
-            Have an internship, co-op, or collaboration in mind? Reach out directly — details below.
-          </p>
+          <p class="contact-cta-lead">Have an internship, co-op or collaboration in mind? Reach out directly — details below.</p>
 
           <div class="contact-grid">
             <a class="contact-block" href="mailto:edwardmayen07@outlook.com">
-              <div class="contact-block-title">// Email</div>
-              <div class="contact-value">edwardmayen07@outlook.com ↗</div>
+              <div class="contact-block-title">Email</div>
+              <span class="contact-value">edwardmayen07@outlook.com ↗</span>
             </a>
             <a class="contact-block" href="tel:6477744169">
-              <div class="contact-block-title">// Phone</div>
-              <div class="contact-value">647-774-4169 ↗</div>
+              <div class="contact-block-title">Phone</div>
+              <span class="contact-value">647-774-4169 ↗</span>
             </a>
             <div class="contact-block contact-block-static">
-              <div class="contact-block-title">// Location</div>
-              <div class="contact-value">Mississauga, Ontario, Canada</div>
+              <div class="contact-block-title">Location</div>
+              <span class="contact-value">Mississauga, Ontario, Canada</span>
             </div>
           </div>
 
@@ -453,101 +459,105 @@
       <div class="footer-links">
         <a href="#hero">Top</a>
         <a href="#about">About</a>
+        <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#awards">Awards</a>
         <a href="#contact">Contact</a>
       </div>
+      <span class="footer-note">© <span id="year">2026</span> Edward Mayen</span>
     </div>
   </footer>
-</div>
-
-<script>
-
-document.addEventListener("DOMContentLoaded", () => {
-  const bg = document.querySelector('.parallax-bg');
-  if (!bg) return;
-
-  // Get the CSS variables
-  const styles = getComputedStyle(document.documentElement);
-  
-  // Helper to grab color and encode the '#' symbol for the data URI
-  const getColor = (varName) => styles.getPropertyValue(varName).trim().replace('#', '%23');
-
-  const c1 = getColor('--parallax-color-1') || '%231f1d26';
-  const c2 = getColor('--parallax-color-2') || '%2325232d';
-  const c3 = getColor('--parallax-color-3') || '%232c2936';
-
-  // The SVG string with template literals for the colors
-  const svg = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='840' height='840' viewBox='0 0 840 840'%3E%3Cdefs%3E%3Cstyle%3E.tri%7Bfill:${c1}%7D.tri2%7Bfill:${c2};fill-opacity:0.8%7D.tri3%7Bfill:${c3}%7D%3C/style%3E%3C/defs%3E%3Cpath class='tri' d='M420 0L840 420H0z'/%3E%3Cpath class='tri2' d='M0 420l420 420V420z'/%3E%3Cpath class='tri' d='M420 840L840 420v420z'/%3E%3Cpath class='tri3' d='M105 315l105 105-105 105z'/%3E%3Cpath class='tri' d='M210 105l105 105-105 105z'/%3E%3Cpath class='tri2' d='M525 525l157.5 157.5-157.5 157.5z'/%3E%3Cpath class='tri3' d='M735 105l105 105-105 105z'/%3E%3Cpath class='tri2' d='M210 630l157.5 157.5-157.5 157.5z'/%3E%3Cpath class='tri' d='M630 105l105 105-105 105z'/%3E%3Cpath class='tri3' d='M0 210l105 105H0z'/%3E%3Cpath class='tri2' d='M420 210l105 105-105 105z'/%3E%3Cpath class='tri' d='M735 315l105 105H735 z'/%3E%3Cpath class='tri3' d='M420 420l105 105-105 105z'/%3E%3Cpath class='tri2' d='M0 840l105-105-105 105z'/%3E%3Cpath class='tri' d='M630 630l157.5 157.5-157.5 157.5z'/%3E%3C/svg%3E`;
-
-  // Apply to the div
-  bg.style.backgroundImage = `url("${svg}")`;
-});
-
-  window.addEventListener('scroll', () => {
-    const scrollY = window.scrollY;
-    const bg = document.querySelector('.parallax-bg');
-    if (bg) {
-      // Shifts the background image vertically at a slower rate for true infinite parallax
-      bg.style.backgroundPosition = `0 ${scrollY * 0.7}px`;
-    }
-	const stripes = document.querySelector('.stripe-bg');
-	if (stripes) {
-	stripes.style.backgroundPosition = `0 ${scrollY * 0.4}px`;
-	}
-
-    const waveform = document.querySelector('.parallax-waveform');
-    if (waveform) {
-		// Calculate the horizontal shift based on scroll
- 			 const shift = scrollY * 0.25;
-  
-		  // Apply the shift to BOTH background layers
-		  // Top layer starts at 0px X, Bottom layer starts at -350px X
- 		 waveform.style.backgroundPosition = `${shift}px 15%, ${-350 + shift}px 95%`;
-    }
-    const circuit = document.querySelector('.parallax-circuit');
-    if (circuit) {
-      // Slowest layer, drifts the opposite vertical direction for depth
-      circuit.style.backgroundPosition = `0 ${-scrollY * 0.15}px`;
-    }
-  });
-</script>
 
   <script>
+    // Original geometric background: triangle field + RTL waveform.
+    document.addEventListener('DOMContentLoaded', () => {
+      const bg = document.querySelector('.parallax-bg');
+      if (!bg) return;
+
+      const styles = getComputedStyle(document.documentElement);
+      const color = name => styles.getPropertyValue(name).trim().replace('#', '%23');
+      const c1 = color('--parallax-color-1') || '%230c1727';
+      const c2 = color('--parallax-color-2') || '%23101d30';
+      const c3 = color('--parallax-color-3') || '%2314243a';
+
+      const svg = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='840' height='840' viewBox='0 0 840 840'%3E%3Cdefs%3E%3Cstyle%3E.tri%7Bfill:${c1}%7D.tri2%7Bfill:${c2};fill-opacity:0.8%7D.tri3%7Bfill:${c3}%7D%3C/style%3E%3C/defs%3E%3Cpath class='tri' d='M420 0L840 420H0z'/%3E%3Cpath class='tri2' d='M0 420l420 420V420z'/%3E%3Cpath class='tri' d='M420 840L840 420v420z'/%3E%3Cpath class='tri3' d='M105 315l105 105-105 105z'/%3E%3Cpath class='tri' d='M210 105l105 105-105 105z'/%3E%3Cpath class='tri2' d='M525 525l157.5 157.5-157.5 157.5z'/%3E%3Cpath class='tri3' d='M735 105l105 105-105 105z'/%3E%3Cpath class='tri2' d='M210 630l157.5 157.5-157.5 157.5z'/%3E%3Cpath class='tri' d='M630 105l105 105-105 105z'/%3E%3Cpath class='tri3' d='M0 210l105 105H0z'/%3E%3Cpath class='tri2' d='M420 210l105 105-105 105z'/%3E%3Cpath class='tri' d='M735 315l105 105H735 z'/%3E%3Cpath class='tri3' d='M420 420l105 105-105 105z'/%3E%3Cpath class='tri2' d='M0 840l105-105-105 105z'/%3E%3Cpath class='tri' d='M630 630l157.5 157.5-157.5 157.5z'/%3E%3C/svg%3E`;
+      bg.style.backgroundImage = `url("${svg}")`;
+
+      const waveform = document.querySelector('.parallax-waveform');
+      let ticking = false;
+      const update = () => {
+        const y = window.scrollY;
+        bg.style.backgroundPosition = `0 ${y * 0.7}px`;
+        if (waveform) waveform.style.backgroundPosition = `${y * 0.25}px 15%, ${-350 + y * 0.25}px 95%`;
+        ticking = false;
+      };
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          requestAnimationFrame(update);
+          ticking = true;
+        }
+      }, { passive: true });
+      update();
+    });
+  </script>
+
+  <script>
+    // Mobile menu
     const ham = document.getElementById('hamburger');
     const navLinks = document.getElementById('navLinks');
-    ham.addEventListener('click', () => { ham.classList.toggle('open'); navLinks.classList.toggle('open'); });
-    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { ham.classList.remove('open'); navLinks.classList.remove('open'); }));
+    ham.addEventListener('click', () => {
+      const open = ham.classList.toggle('open');
+      navLinks.classList.toggle('open', open);
+      ham.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      ham.classList.remove('open');
+      navLinks.classList.remove('open');
+      ham.setAttribute('aria-expanded', 'false');
+    }));
 
-    const sections = document.querySelectorAll('section[id]');
-    const navA = document.querySelectorAll('.nav-link');
-    sections.forEach(s => new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) navA.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id)); });
-    }, { threshold: 0.35 }).observe(s));
+    // Active nav link
+    const navAnchors = document.querySelectorAll('.nav-link');
+    document.querySelectorAll('section[id]').forEach(section => {
+      new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+          }
+        });
+      }, { threshold: 0.35 }).observe(section);
+    });
 
-    const revealObs = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
+    // Reveal on scroll
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
     }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-    // Hide image element when src is missing/broken, show placeholder
+    // Show a placeholder if an image is missing
     document.querySelectorAll('.card-img, .hero-img, .about-img').forEach(img => {
       const wrap = img.closest('.card-img-wrap, .hero-img-wrap, .about-img-wrap');
       const placeholder = wrap.querySelector('.card-img-placeholder, .hero-img-placeholder, .about-img-placeholder');
       const toggle = () => {
-        const hasImg = img.complete && img.naturalWidth > 0;
-        img.style.display = hasImg ? 'block' : 'none';
-        placeholder.style.display = hasImg ? 'none' : 'flex';
+        const hasImage = img.complete && img.naturalWidth > 0;
+        img.style.display = hasImage ? 'block' : 'none';
+        placeholder.style.display = hasImage ? 'none' : 'flex';
       };
       toggle();
       img.addEventListener('load', toggle);
-      img.addEventListener('error', () => { img.style.display = 'none'; placeholder.style.display = 'flex'; });
+      img.addEventListener('error', () => {
+        img.style.display = 'none';
+        placeholder.style.display = 'flex';
+      });
     });
 
-    document.querySelector('.hero-title').innerHTML += '<span style="color:var(--accent)" class="cursor-blink">_</span>';
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
-  <style>.cursor-blink{animation:blink 1.2s steps(1) infinite}</style>
-  
 </body>
 </html>
