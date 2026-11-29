@@ -540,21 +540,17 @@
     }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-    // Show a placeholder if an image is missing
+    // Show a placeholder only when an image actually fails to load.
+    // Never hide lazy images up front: a display:none image is never fetched.
     document.querySelectorAll('.card-img, .hero-img, .about-img').forEach(img => {
       const wrap = img.closest('.card-img-wrap, .hero-img-wrap, .about-img-wrap');
-      const placeholder = wrap.querySelector('.card-img-placeholder, .hero-img-placeholder, .about-img-placeholder');
-      const toggle = () => {
-        const hasImage = img.complete && img.naturalWidth > 0;
-        img.style.display = hasImage ? 'block' : 'none';
-        placeholder.style.display = hasImage ? 'none' : 'flex';
-      };
-      toggle();
-      img.addEventListener('load', toggle);
-      img.addEventListener('error', () => {
+      const placeholder = wrap && wrap.querySelector('.card-img-placeholder, .hero-img-placeholder, .about-img-placeholder');
+      const showFallback = () => {
         img.style.display = 'none';
-        placeholder.style.display = 'flex';
-      });
+        if (placeholder) placeholder.style.display = 'flex';
+      };
+      if (img.complete && img.naturalWidth === 0) showFallback();
+      img.addEventListener('error', showFallback);
     });
 
     document.getElementById('year').textContent = new Date().getFullYear();
