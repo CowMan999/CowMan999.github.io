@@ -747,39 +747,52 @@ nav::after {
     repeating-linear-gradient(90deg, transparent 0 39px, var(--accent-line) 39px 40px);
   opacity: 0.35;
 }
+.card-img-wrap > a:first-of-type {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
 .card-img {
   position: relative;
   z-index: 1;
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  padding: 34px;
+  object-fit: cover;
+  object-position: center;
   display: block;
   transition: transform var(--t-reveal) var(--ease);
 }
 .project-card:hover .card-img { transform: scale(1.04); }
 .card-img-placeholder { color: var(--accent-mid); }
 
-/* Reticle brackets on image frames */
-.corner-frame::after {
+/* Animated hover brackets — top-right and bottom-left only */
+.corner-frame > a:first-of-type::before,
+.corner-frame > a:first-of-type::after {
   content: '';
   position: absolute;
   inset: 12px;
   z-index: 2;
   pointer-events: none;
   opacity: 0;
-  background:
-    linear-gradient(var(--accent), var(--accent)) top left / 16px 2px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) top left / 2px 16px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) top right / 16px 2px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) top right / 2px 16px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) bottom left / 16px 2px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) bottom left / 2px 16px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) bottom right / 16px 2px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) bottom right / 2px 16px no-repeat;
-  transition: opacity var(--t) var(--ease), inset var(--t) var(--ease);
+  transition: opacity var(--t) var(--ease), transform var(--t-reveal) var(--ease);
 }
-.project-card:hover .corner-frame::after { opacity: 1; inset: 8px; }
+.corner-frame > a:first-of-type::before {
+  background:
+    linear-gradient(var(--accent), var(--accent)) top right / 26px 3px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) top right / 3px 26px no-repeat;
+  transform: translate(12px, -12px);
+}
+.corner-frame > a:first-of-type::after {
+  background:
+    linear-gradient(var(--accent), var(--accent)) bottom left / 26px 3px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) bottom left / 3px 26px no-repeat;
+  transform: translate(-12px, 12px);
+}
+.project-card:hover .corner-frame > a:first-of-type::before,
+.project-card:hover .corner-frame > a:first-of-type::after {
+  opacity: 1;
+  transform: translate(0, 0);
+}
 
 .card-badge {
   position: absolute;
@@ -848,7 +861,6 @@ nav::after {
 
 @media (max-width: 900px) {
   .card-img-wrap { width: 45%; min-height: 300px; }
-  .card-img { padding: 22px; }
   .card-body { padding: 28px 24px; }
 }
 @media (max-width: 700px) {
@@ -1075,10 +1087,6 @@ footer {
 }
 @keyframes driftRight { from { translate: 0 0; } to { translate: -18px 22px; } }
 @keyframes driftLeft { from { translate: 0 0; } to { translate: 16px -18px; } }
-@keyframes markFlip {
-  0%, 100% { transform: rotate(0); }
-  50% { transform: rotate(180deg) scale(0.72); }
-}
 
 .hero-name { animation: none; }
 .hero-name span,
@@ -1091,8 +1099,6 @@ footer {
 .contact-shard-r { animation: driftRight 9s ease-in-out infinite alternate; }
 .shard-hero-l,
 .contact-shard-l { animation: driftLeft 11s ease-in-out infinite alternate; }
-
-.nav-logo:hover .nav-logo-mark { animation: markFlip 0.45s var(--ease); }
 
 .btn { position: relative; isolation: isolate; overflow: hidden; }
 .btn::after {
